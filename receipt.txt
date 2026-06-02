@@ -1,0 +1,24 @@
+Date: Tue Jun  2
+Time: 18:14:16
+Bill Number: 33
+Customer Name: moiz
+Phone Number: 032164888837
+------------------------------------------------
+                        Original Bill 
+------------------------------------------------
+Product Details: 
+Price	Quantity	Discount	Total
+------------------------------------------------
+                          Sales Items 
+------------------------------------------------
+EveryDay Tea Whitener
+550	4	0	2200
+KitKat 2 Finger
+50	50	0	2500
+------------------------------------------------
+Total Value: 4700
+Discount Value: 0
+Invoice Value: 4700
+Cash Paid: 5000
+Customer Balance: 300
+------------------------------------------------
